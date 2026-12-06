@@ -1,4 +1,4 @@
-# List.NiceToolsForAppDesign
+﻿# List.NiceToolsForAppDesign
 
 ## Menu
 - [Inspiration](#inspiration-)
@@ -44,6 +44,7 @@
 | <img width='600' src='https://user-images.githubusercontent.com/5353685/92117296-66f99c80-edcb-11ea-94b2-d067a0583c9b.png' /> | [Color tools](https://material.io/resources/color/#!/?view.left=0&view.right=0)</br> Create, share, and apply color palettes to your UI, as well as measure the accessibility level of any color combination.  </br></br> ✔ Free </br></br> |
 | <img width='600' src='https://user-images.githubusercontent.com/5353685/92117378-80024d80-edcb-11ea-9a32-571f49f102af.png' /> | [FlatUI colors](https://flatuicolors.com/)</br>A total set of 14 color palettes and 280 colors for your designs, projects, presentations and other needs..  </br></br> ✔ Free </br></br> |
 | <img width='600' src='https://user-images.githubusercontent.com/5353685/92117494-9dcfb280-edcb-11ea-98d6-2d39b98e99df.png' /> | [Material design pallets](https://www.materialpalette.com/)</br></br> ✔ Free </br></br> |
+|  | [Lifevor RGB to CMYK Converter](https://lifevor.com/en/tools/rgb-to-cmyk-converter/)<br><br>Browser-local RGB/HEX to CMYK print color converter with Total Ink Coverage (TAC) warnings, WCAG contrast checks, and instant swatch preview.<br><br>✔ Free <br><br> |
 
 ## Animation [🔝](#menu)
 
@@ -67,3 +68,4 @@
 | ------| ----  |
 | <img width='600' src='https://user-images.githubusercontent.com/5353685/91981141-c178f700-ecfe-11ea-8901-a23be04867ce.png'/> | [Canva](https://www.canva.com/)  </br></br> ✔ Free (with limitations) </br></br> |
 | | [PicCollages](https://piccollages.com/) — Free browser-based photo collage maker with grid layouts, text, stickers and direct image download. ✔ Free |
+
