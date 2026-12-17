@@ -67,3 +67,4 @@
 | ------| ----  |
 | <img width='600' src='https://user-images.githubusercontent.com/5353685/91981141-c178f700-ecfe-11ea-8901-a23be04867ce.png'/> | [Canva](https://www.canva.com/)  </br></br> ✔ Free (with limitations) </br></br> |
 | | [PicCollages](https://piccollages.com/) — Free browser-based photo collage maker with grid layouts, text, stickers and direct image download. ✔ Free |
+| | [Magic Hour](https://magichour.ai/) </br> Browser-based AI video, image, and audio creation and editing platform for creators and app teams (image-to-video, AI video/image editor, lip sync, and developer API/SDKs). </br></br> ✔ Free (with limitations) </br></br> |
