@@ -44,6 +44,7 @@
 | <img width='600' src='https://user-images.githubusercontent.com/5353685/92117296-66f99c80-edcb-11ea-94b2-d067a0583c9b.png' /> | [Color tools](https://material.io/resources/color/#!/?view.left=0&view.right=0)</br> Create, share, and apply color palettes to your UI, as well as measure the accessibility level of any color combination.  </br></br> ✔ Free </br></br> |
 | <img width='600' src='https://user-images.githubusercontent.com/5353685/92117378-80024d80-edcb-11ea-9a32-571f49f102af.png' /> | [FlatUI colors](https://flatuicolors.com/)</br>A total set of 14 color palettes and 280 colors for your designs, projects, presentations and other needs..  </br></br> ✔ Free </br></br> |
 | <img width='600' src='https://user-images.githubusercontent.com/5353685/92117494-9dcfb280-edcb-11ea-98d6-2d39b98e99df.png' /> | [Material design pallets](https://www.materialpalette.com/)</br></br> ✔ Free </br></br> |
+|  | [Pik](https://actnow.dev/pik)<br><br>Color picker for Mac and Windows that keeps colors in palettes, pastes them as code for SwiftUI, Jetpack Compose, Flutter or CSS and checks WCAG contrast.<br><br>❌ Free (15-day trial) <br><br> |
 
 ## Animation [🔝](#menu)
 
