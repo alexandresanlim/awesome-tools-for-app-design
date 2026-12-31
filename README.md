@@ -60,6 +60,7 @@
 | <img width='600' src='https://user-images.githubusercontent.com/5353685/91981041-9bebed80-ecfe-11ea-8ccd-e66a49a94613.png'/> | [ShotBot](https://app.shotbot.io/) </br></br> ✔ Free </br></br> |
 | <img width='600' src='https://user-images.githubusercontent.com/5353685/91981098-b45c0800-ecfe-11ea-88d8-0d8f0bd44114.png'/> | [TheAppLaunchPad](https://theapplaunchpad.com/) </br> Create beautiful customized screenshots for your App store & Google play pages. </br></br> ❌ Free </br></br> |
 |  | [Store Screenshot Validator](https://martingruner.com/tools/store-screenshot-validator)<br><br>Check screenshot dimensions, format, file size, and set count against store requirements locally in the browser.<br><br>✔ Free <br><br> |
+|  | [One Million Tools App Store Screenshot Maker](https://onemilliontools.com/image/app-store-screenshot-maker) </br> Turn screenshots and screen recordings into App Store and Google Play listing graphics with captions, device frames and backgrounds. </br></br> ✔ Free </br></br> |
 
 ## Brand kit [🔝](#menu)
 
